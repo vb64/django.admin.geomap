@@ -40,6 +40,6 @@ Pull requests are the best way to propose changes to the codebase.
 - Make sure your code lints.
 - Issue that pull request!
 
-## Any contributions you make will be under the MIT Software License
+## Any contributions you make will be under the MITNC-1.1 Software License
 
-When you submit code changes, your submissions are understood to be under the same [MIT License](http://choosealicense.com/licenses/mit/) that covers the project. Feel free to contact the maintainers if that's a concern.
+When you submit code changes, your submissions are understood to be under the same [MITNC-1.1 License](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) that covers the project. Feel free to contact the maintainers if that's a concern.
